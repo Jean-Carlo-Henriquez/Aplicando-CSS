@@ -1,0 +1,26 @@
+/* Color de fondo de toda la página */
+body {
+    background-color: #ffbdf4; /* Puedes cambiarlo por tu color favorito */
+}
+
+/* Párrafo de inicio en azul y centrado */
+#inicio {
+    color: blue;
+    text-align: center;
+}
+
+/* Párrafo de contacto en rojo, alineado a la derecha y con fuente grande */
+#contacto {
+    color: red;
+    text-align: right;
+    font-size: 25px;
+}
+
+/* Todos los encabezados, h2, h3... con la misma fuente */
+ h2, h3, h4, h5, h6 {
+    font-family: 'Arial', sans-serif;
+}
+
+h1{
+    color: blue;
+}
